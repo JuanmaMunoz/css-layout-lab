@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CSS Layout Lab has moved · se ha trasladado</title>
+<link rel="canonical" href="https://css-layout-lab.com/en/grid">
+<meta name="google-site-verification" content="WG9TTQ9SrU8UnFkQdWFqDpCfCVQ6iBr85tEyEc2RK4A">
+<script>
+(function () {
+  var map = { '': '', 'home': '', 'introduction': '/introduction', 'block&inline': '/block-inline', 'block%26inline': '/block-inline', 'flex': '/flex', 'grid': '/grid' };
+  var seg = location.pathname.replace(/^\/css-layout-lab\/?/, '').replace(/\/+$/, '').replace(/\/index\.html$/, '');
+  var path = Object.prototype.hasOwnProperty.call(map, seg) ? map[seg] : '';
+  var lang = 'en';
+  try {
+    var saved = localStorage.getItem('language');
+    if (saved) { lang = saved.indexOf('es') === 0 ? 'es' : 'en'; }
+    else if ((navigator.language || '').toLowerCase().indexOf('es') === 0) { lang = 'es'; }
+  } catch (e) {}
+  location.replace('https://css-layout-lab.com/' + lang + path);
+})();
+</script>
+<meta http-equiv="refresh" content="0; url=https://css-layout-lab.com/en/grid">
+<style>body{font-family:system-ui,sans-serif;display:grid;place-items:center;min-height:100vh;margin:0;text-align:center;background:#f5f2eb;color:#1c1c1c}a{color:#0077aa}</style>
+</head>
+<body>
+<main>
+<h1>CSS Layout Lab has moved</h1>
+<p>The new version is at <a href="https://css-layout-lab.com/en/grid">css-layout-lab.com</a>.</p>
+<p lang="es">La nueva versión está en <a href="https://css-layout-lab.com/es/grid">css-layout-lab.com</a>.</p>
+</main>
+</body>
+</html>
